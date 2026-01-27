@@ -24,9 +24,7 @@
 
 | iOS/iPad  | Android  | 
 |:------------- |:---------------:|
-| <img width="1179" height="2556" alt="image" src="https://github.com/user-attachments/assets/93aef139-1f95-427a-82d4-02871404101d" /> | 
-<img width="1176" height="2400" alt="image" src="https://github.com/user-attachments/assets/9b70fd25-419b-449f-97ce-efd30eabd667" />
- | 
+| <img width="1179" height="2556" alt="image" src="https://github.com/user-attachments/assets/93aef139-1f95-427a-82d4-02871404101d" /> | <img width="1176" height="2400" alt="image" src="https://github.com/user-attachments/assets/9b70fd25-419b-449f-97ce-efd30eabd667" /> | 
 
 桌面端：
 
