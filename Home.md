@@ -2,7 +2,9 @@ Welcome to the keenotes wiki!
 
 ## KeeNotes产品介绍PPT
 
-[keenotes_intro-v1.pdf](https://github.com/user-attachments/files/24874222/keenotes_intro-v1.pdf)
+- [keenotes_intro-v1.pdf](https://github.com/user-attachments/files/24874222/keenotes_intro-v1.pdf)
+- [keenotes_intro-v2.pdf](https://github.com/user-attachments/files/24989264/keenotes_intro-v2.pdf)
+
 
 
 ## 后续更新
